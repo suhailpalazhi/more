@@ -39,3 +39,13 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Portfolio specific ignores
+.agents/
+.claude/
+.mcp.json
+CONTENT_UPDATE.md
+Instructions.md.md
+skills/
+skills-lock.json
+Projects/
